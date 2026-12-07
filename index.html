@@ -1,111 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7f4">
-  <meta name="description" content="Sanika Sakhare is a UI/UX designer creating thoughtful, user-centered digital experiences and intuitive product interfaces.">
-  <title>Sanika Sakhare — UI/UX Designer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanika Sakhare - UI/UX Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav-shell" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Sanika Sakhare home"><span class="brand-mark">s.</span><span>Sanika Sakhare</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a class="nav-contact" href="#contact">Let&apos;s talk <span aria-hidden="true">↗</span></a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="availability"><span class="availability-dot"></span> UI/UX designer · Pune, India</div>
-        <h1 id="hero-title">Good interfaces<br>begin with <span class="serif-accent">listening.</span></h1>
-        <p class="hero-intro">I&apos;m Sanika, a UI/UX designer in Pune. I learn how people work, then design interfaces that make the next step clear.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
-          <a class="text-link" href="mailto:sakharesanika25@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Sanika Sakhare</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
         </div>
-        <div class="hero-footnote"><span>My approach</span><span>Research · Flows · Prototypes</span></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract composition inspired by interface design" role="img">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-note note-top"><span class="tiny-spark">✳</span><span>Start with the user<br><strong>Then shape the flow</strong></span></div>
-        <div class="art-sculpture"><div class="sculpture-core"></div><div class="sculpture-loop"></div><div class="sculpture-chip">S<span>.</span></div></div>
-        <div class="art-note note-bottom"><span class="note-icon">✳</span><span>Research →<br>wireframes → prototype</span></div>
-        <span class="art-caption">How a design takes shape</span>
-      </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Hi, I'm Sanika Sakhare</h1>
+            <h2 class="hero-subtitle">UI/UX Designer</h2>
+            <p class="hero-description">Passionate about creating user-friendly digital experiences</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
     </section>
 
-    <section class="work section-wrap" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK · 2025—26</p><h2 id="work-title">A few things I&apos;ve <span class="serif-accent">worked on.</span></h2></div><p class="section-aside">A mobile shopping experience, a travel concept, and a creative studio site.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-studio">
-          <a class="project-visual visual-studio" href="#contact" aria-label="Ask me about the Studio Agency project">
-            <img class="project-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Sunlit creative studio with a long shared worktable" loading="lazy" decoding="async">
-            <span class="image-tag">Studio Agency <span>· personal concept</span></span>
-          </a>
-          <div class="project-meta"><div><p class="eyebrow">WEB DESIGN · FIGMA</p><h3>Studio Agency</h3><p class="project-summary">A personal concept for a creative agency website, with a focus on typography, layout, and clear navigation.</p></div><span class="project-year">2026</span></div>
-        </article>
-        <article class="project-card project-stride">
-          <a class="project-visual visual-stride" href="https://www.figma.com/community/file/1572519772054679564" target="_blank" rel="noreferrer" aria-label="View Stride mobile ecommerce project in Figma">
-            <img class="project-image" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Red running shoe against a bold red background" loading="lazy" decoding="async">
-            <span class="image-tag">Stride <span>· mobile commerce</span></span>
-          </a>
-          <div class="project-meta"><div><p class="eyebrow">MOBILE APP · FIGMA</p><h3>Stride</h3><p class="project-summary">Designed 20+ mobile screens for product discovery, browsing, and shopping, with reusable Figma components and an interactive prototype.</p></div><span class="project-year">2025</span></div>
-        </article>
-        <article class="project-card project-travel">
-          <a class="project-visual visual-travel" href="https://www.figma.com/design/XIe4Odty1t9Ey11F7mFmyi/airtravel?node-id=0-1&p=f&t=YVJ9K3sg1kJ0ipnR-0" target="_blank" rel="noreferrer" aria-label="View Air Travel booking website project in Figma">
-            <img class="project-image" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Mountain peaks rising above a valley under a clear sky" loading="lazy" decoding="async">
-            <span class="image-tag">Air Travel <span>· booking concept</span></span>
-          </a>
-          <div class="project-meta"><div><p class="eyebrow">WEB EXPERIENCE · FIGMA</p><h3>Air Travel</h3><p class="project-summary">A responsive flight-booking homepage concept focused on useful information hierarchy, intuitive navigation, and visual balance.</p></div><span class="project-year">2025</span></div>
-        </article>
-      </div>
-      <p class="project-note">Supporting photography via Unsplash. Open each project to view the design work in Figma.</p>
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Passionate UI/UX designer eager to create user-friendly digital experiences. Strong foundation in design principles and user research with hands-on experience in modern design tools.</p>
+                    
+                    <div class="education">
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <h4>Modern College of Commerce and Computer Studies, Nigdi</h4>
+                            <p class="date">06/2023 - 06/2026</p>
+                            <p>Bachelor of Commerce (BCom)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="about section-wrap" id="about" aria-labelledby="about-title">
-      <div class="about-intro"><p class="eyebrow">ABOUT</p><h2 id="about-title">Design starts<br>with <span class="serif-accent">people.</span></h2></div>
-      <div class="about-detail"><p class="about-lede">I&apos;m a UI/UX designer based in Pune, interested in how people use the tools around them.</p><p>During my internship at Work&apos;sTruly, I worked on ERP products for HRMS, inventory, production, and sales. I spoke with users, mapped their workflows, and turned what I learned into wireframes and high-fidelity designs. I&apos;m a commerce graduate, and I bring that practical lens to the problems I design for.</p><div class="about-tags"><span>Pune, India</span><span>B.Com · 2023–2026</span><span>Google UX Certificate</span></div></div>
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Design Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Figma</span>
+                        <span class="skill-item">Adobe XD</span>
+                        <span class="skill-item">Photoshop</span>
+                        <span class="skill-item">Illustrator</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Design Process</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">User Research</span>
+                        <span class="skill-item">Wireframing</span>
+                        <span class="skill-item">Prototyping</span>
+                        <span class="skill-item">Visual Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Development</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">HTML</span>
+                        <span class="skill-item">CSS</span>
+                        <span class="skill-item">Responsive Design</span>
+                        <span class="skill-item">Mobile Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="capabilities section-wrap" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading compact-heading"><div><p class="eyebrow">SKILLS &amp; TOOLS</p><h2 id="skills-title">What I work <span class="serif-accent">with.</span></h2></div><p class="section-aside">The methods and tools I&apos;ve used in my design work.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card"><span class="skill-index">01</span><h3>UX design</h3><ul><li>User research</li><li>User interviews</li><li>User flows</li><li>Wireframing</li><li>Information architecture</li></ul></article>
-        <article class="skill-card"><span class="skill-index">02</span><h3>UI design</h3><ul><li>High-fidelity design</li><li>Prototyping</li><li>Interaction design</li><li>Responsive design</li><li>Typography</li></ul></article>
-        <article class="skill-card"><span class="skill-index">03</span><h3>Design systems</h3><ul><li>Auto Layout</li><li>Components</li><li>Variants</li><li>Visual hierarchy</li></ul></article>
-        <article class="skill-card"><span class="skill-index">04</span><h3>Tools</h3><ul><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Illustrator</li><li>Jira · Google Sheets · AI tools</li></ul></article>
-      </div>
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Stride - Mobile Ecommerce App</h3>
+                        <p class="project-date">1/10/2025 - 1/11/2025</p>
+                        <p class="project-description">Designed a modern mobile clothing store UI with over 20+ responsive screens using Figma.<p>
+                            
+                        <p class="project-description">Implemented Auto Layout, component variants, and consistent visual hierarchy for scalable design.<p>
+                        <div class="project-tools">
+                            <span class="tool">Figma</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.figma.com/community/file/1572519772054679564" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Air Travel - Flight Booking Website </h3>
+                        <p class="project-date">1/10/2025 - 1/11/2025</p>
+                        <p class="project-description">Created a responsive flight booking homepage with a modern, user-friendly layout.<p>
+                            
+                        <p class="project-description">Focused on information hierarchy, intuitive navigation, and visual balance.<p>
+                        <div class="project-tools">
+                            <span class="tool">Figma</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.figma.com/design/XIe4Odty1t9Ey11F7mFmyi/airtravel?node-id=0-1&p=f&t=YVJ9K3sg1kJ0ipnR-0" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="experience section-wrap" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading compact-heading"><div><p class="eyebrow">THE JOURNEY SO FAR</p><h2 id="experience-title">Learning by <span class="serif-accent">doing.</span></h2></div></div>
-      <div class="timeline">
-        <article class="timeline-row"><span class="timeline-date">JAN 2026 — AUG 2026</span><div class="timeline-copy"><h3>UI/UX Design Intern <span>· Work&apos;sTruly</span></h3><p>Designed interfaces for HRMS, inventory, production, and sales modules. Interviewed users, mapped workflows, and developed wireframes and high-fidelity screens in Figma, collaborating with the team in Jira.</p></div><span class="timeline-kind">INTERNSHIP</span></article>
-        <article class="timeline-row"><span class="timeline-date">2023 — 2026</span><div class="timeline-copy"><h3>Bachelor of Commerce <span>· Modern College, Pune</span></h3><p>Modern College of Commerce and Computer Studies, Nigdi.</p></div><span class="timeline-kind">EDUCATION</span></article>
-      </div>
-      <div class="certification"><span class="eyebrow">ALWAYS IN PROGRESS</span><p>Google UX Design Certificate <span>· Coursera</span><br>Figma for Beginners <span>· Figma Community Course</span></p></div>
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:sakharesanika25@gmail.com">sakharesanika25@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/sanikasakhare/" target="_blank">LinkedIn</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Pune, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card"><div class="contact-glow"></div><p class="eyebrow">CONTACT</p><h2 id="contact-title">Have a<br><span class="serif-accent">project?</span></h2><p class="contact-copy">For work enquiries or a chat about design, email me.</p><a class="button button-dark" href="mailto:sakharesanika25@gmail.com">Say hello <span aria-hidden="true">↗</span></a><div class="contact-details"><a href="mailto:sakharesanika25@gmail.com">sakharesanika25@gmail.com</a><a href="https://www.linkedin.com/in/sanikasakhare/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Pune, India</span></div></div>
-    </section>
-  </main>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sanika Sakhare. All rights reserved.</p>
+        </div>
+    </footer>
 
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">s.</span><span>Sanika Sakhare</span></a><span>Pune, India · © <span id="year">2026</span></span><a href="#home">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
-</html>
+</html> 
